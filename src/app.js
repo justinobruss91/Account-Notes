@@ -8,7 +8,7 @@
       blurb: 'Why we are exploring this, what we want to achieve, and how the three efforts fit together.',
       view: () => html`<div class="an-stage"><${AN.Brief} /></div>` },
     { id: 'roadmap', label: 'Roadmap', icon: 'date_time', who: 'Sequencing · rough',
-      blurb: 'How the three efforts roll out: the Enhancement first, then the TM and AM experiences in parallel through 2027. Click a bar or card to open that experience.',
+      blurb: 'How the three efforts roll out: the Enhancement first, then the TM and AM experiences in parallel. Lengths are rough suggestions, not dates. Click a bar or card to open that experience.',
       view: () => html`<div class="an-stage an-stage_desktop"><${AN.Roadmap} /></div>` },
     { id: 'quick', n: 1, label: 'Enhancement: Related on Dashboard', who: 'Territory Manager · Apex iPad',
       blurb: 'Short-term fix: the HQ/regional files from the Related tab sit right on the Visit Dashboard. TMs tap a file and preview it without leaving the dashboard.',

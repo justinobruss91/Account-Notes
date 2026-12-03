@@ -236,7 +236,7 @@ body { color: var(--slds-g-color-on-surface-3); }
 .an-road__axis { display: grid; grid-template-columns: 7rem 1fr; }
 .an-road__ticks { position: relative; height: 2.5rem; }
 .an-road__ticks span { position: absolute; top: var(--slds-g-spacing-2); transform: translateX(-50%); font-size: var(--slds-g-font-scale-neg-1); color: var(--slds-g-color-on-surface-2); font-weight: 600; text-align: center; line-height: 1.2; }
-.an-road__ticks small { display: block; font-weight: 400; color: var(--slds-g-color-on-surface-1); }
+.an-road__axis-pad { padding-top: var(--slds-g-spacing-2); font-size: var(--slds-g-font-scale-neg-1); color: var(--slds-g-color-on-surface-1); }
 .an-road__phases { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--slds-g-spacing-4); }
 .an-road__phase { margin: 0 !important; padding: var(--slds-g-spacing-4); }
 .an-road__tags { display: flex; flex-wrap: wrap; gap: var(--slds-g-spacing-1); margin-bottom: var(--slds-g-spacing-3); }

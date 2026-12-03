@@ -27,8 +27,8 @@
     ],
     efforts: [
       { n: 1, exp: 'quick', name: 'Enhancement: Related on Dashboard', when: 'Near term · ~1–2 months', addresses: ['Notes and files are in separate views', 'Information lives in several places'] },
-      { n: 2, exp: 'tm', name: 'TM: Updated Account Notes', when: '2027 · ~3–6 months', addresses: ['Long-form notes take time to scan', 'Pre-visit access', 'Notes and files are in separate views'] },
-      { n: 3, exp: 'am', name: 'AM: Guided Publishing', when: '2027, in parallel with #2', addresses: ['Text-only authoring', 'Unclear whether messages landed', 'Information lives in several places'] },
+      { n: 2, exp: 'tm', name: 'TM: Updated Account Notes', when: 'Longer term · ~3–6 months', addresses: ['Long-form notes take time to scan', 'Pre-visit access', 'Notes and files are in separate views'] },
+      { n: 3, exp: 'am', name: 'AM: Guided Publishing', when: 'Longer term · ~3–6 months, in parallel with #2', addresses: ['Text-only authoring', 'Unclear whether messages landed', 'Information lives in several places'] },
     ],
     principles: [
       'Keep the Hot Topic + “P” categories TMs already know.',

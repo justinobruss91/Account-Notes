@@ -5,9 +5,8 @@
   const { html } = window.htmPreact;
   const { Icon, Badge } = AN;
 
-  const TOTAL = 9; // months shown on the axis
-  const MONTHS = ['Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct']; // axis starts Dec 2026
-  const monthName = (m) => MONTHS[m] + (m === 0 ? ' 2026' : ' 2027');
+  const TOTAL = 9; // months shown on the axis, counted from kickoff (no calendar dates on purpose)
+  const startsAt = (m) => (m === 0 ? 'starts first' : `starts after ~${m} months`);
 
   // start: month the work begins; min/max: rough dev-cycle range in months
   // step: 1 = lower complexity, 2 = higher complexity (height on the stairs)
@@ -17,7 +16,7 @@
       why: 'Nearest-term and easiest: uses the existing Related files, so there is no new content model and AM workflows stay the same.' },
     { n: 2, exp: 'tm', name: 'TM: Updated Account Notes', who: 'Apex (TM)', start: 2, min: 3, max: 6, step: 2,
       scope: ['Hot Topic + 5 Ps with summaries', 'Files organized by category', 'Pre-visit access (no visit timer)', '“Updated” badges + reviewed logging'],
-      why: 'Longer-term 2027 work: needs a structured notes model and new Apex screens.' },
+      why: 'Longer-term work: needs a structured notes model and new Apex screens.' },
     { n: 3, exp: 'am', name: 'AM: Guided Publishing', who: 'Salesforce (AM)', start: 2, min: 3, max: 6, step: 2,
       scope: ['Account Notes tab on the HQ record', 'Step-by-step wizard with file drop zones', 'Live iPad preview + audience targeting', 'Reviewed % reporting'],
       why: 'Runs in parallel with #2: it produces the structured content that #2 displays, so they ship together.' },
@@ -34,7 +33,7 @@
         <header class="an-road__head">
           <div>
             <h2 class="slds-text-heading_medium"><b>Account Notes — rough sequencing</b></h2>
-            <p class="an-meta">Starts with a small, low-risk enhancement now, then the larger TM and AM changes run in parallel through 2027. Dates are placeholders to show order and relative size, not estimates.</p>
+            <p class="an-meta">Starts with a small, low-risk enhancement, then the larger TM and AM changes run in parallel. Lengths are rough suggestions to show order and relative size, not dates or estimates.</p>
           </div>
           <div class="an-road__legend">
             <span><i class="an-road__swatch"></i>Likely</span>
@@ -64,8 +63,8 @@
           </div>
         </div>
         <div class="an-road__axis">
-          <span class="an-road__axis-pad"></span>
-          <div class="an-road__ticks">${Array.from({ length: TOTAL + 1 }, (_, m) => html`<span style=${`left:${pct(m)}`}>${MONTHS[m]}${m <= 1 ? html`<small>${m ? '2027' : '2026'}</small>` : null}</span>`)}</div>
+          <span class="an-road__axis-pad">Months</span>
+          <div class="an-road__ticks">${Array.from({ length: TOTAL + 1 }, (_, m) => html`<span style=${`left:${pct(m)}`}>${m === 0 ? 'Start' : m}</span>`)}</div>
         </div>
       </article>
 
@@ -78,7 +77,7 @@
           <div class="an-road__tags">
             <${Badge}>${p.who}</${Badge}>
             <${Badge} tone=${p.step === 1 ? 'success' : 'info'}>${p.step === 1 ? 'Lower complexity' : 'Higher complexity'}</${Badge}>
-            <${Badge}>${p.min}–${p.max} months · starts ~${monthName(p.start)}</${Badge}>
+            <${Badge}>${p.min}–${p.max} months · ${startsAt(p.start)}</${Badge}>
           </div>
           <ul class="an-road__scope">${p.scope.map((s) => html`<li><${Icon} name="check" size="xx-small" /> ${s}</li>`)}</ul>
           <p class="an-meta">${p.why}</p>
