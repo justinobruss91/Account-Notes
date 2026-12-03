@@ -55,7 +55,7 @@
     return html`
       <${RecordHeader} account=${s.account} actions=${html`<ul class="slds-button-group-list">
         <li><button class="slds-button slds-button_neutral">Edit</button></li>
-        <li><button class="slds-button slds-button_brand" onClick=${onEdit}>${s.draft ? 'Continue draft' : 'Update Account Notes'}</button></li></ul>`} />
+        <li><button class="slds-button slds-button_brand an-halo" onClick=${onEdit}>${s.draft ? 'Continue draft' : 'Update Account Notes'}</button></li></ul>`} />
       <article class="slds-card an-sf__card">
         <div class="slds-tabs_default">
           <ul class="slds-tabs_default__nav" role="tablist">${['Related', 'Details', 'Account Notes', 'Activity'].map((t) => html`

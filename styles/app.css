@@ -280,3 +280,14 @@ body { color: var(--slds-g-color-on-surface-3); }
   .an-wizard__body { grid-template-columns: 1fr; }
   .an-live { position: static; }
 }
+
+/* Demo affordance: pulsing halo on the button that starts a flow */
+.an-halo { position: relative; z-index: 1; animation: an-halo 1.8s ease-out infinite; }
+@keyframes an-halo {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--slds-g-color-brand-base-50, #0176d3) 55%, transparent); }
+  70%  { box-shadow: 0 0 0 10px color-mix(in srgb, var(--slds-g-color-brand-base-50, #0176d3) 0%, transparent); }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .an-halo { animation: none; box-shadow: 0 0 0 4px color-mix(in srgb, var(--slds-g-color-brand-base-50, #0176d3) 35%, transparent); }
+}
