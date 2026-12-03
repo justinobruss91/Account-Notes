@@ -20,6 +20,10 @@ The experiences share one data store: what an AM publishes in **3** shows up in 
 
 There is no build step: Preact + [htm](https://github.com/developit/htm) load from jsDelivr as plain scripts.
 
+## Share it (single file)
+
+Run `powershell -ExecutionPolicy Bypass -File build-standalone.ps1` to write `Account-Notes-Prototype.html`. That one file holds all of the CSS and JS from `styles/` and `src/`, so you can email it or drop it in Teams and stakeholders just double-click it. It still loads SLDS and Preact from the CDN, so it needs internet access. Re-run the script after any change; don't edit the generated file.
+
 ## Design system: SLDS 2
 
 - Blueprints and icons come from `@salesforce-ux/design-system@2.264.3`. That release ships the **SLDS 2 global styling hooks** (`--slds-g-color-*`, `--slds-g-spacing-*`, `--slds-g-radius-border-*`, `--slds-g-shadow-*`, `--slds-g-font-scale-*`).
