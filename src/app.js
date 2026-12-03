@@ -7,6 +7,9 @@
     { id: 'brief', label: 'Brief', icon: 'description', who: 'Overview',
       blurb: 'Why we are exploring this, what we want to achieve, and how the three efforts fit together.',
       view: () => html`<div class="an-stage"><${AN.Brief} /></div>` },
+    { id: 'roadmap', label: 'Roadmap', icon: 'date_time', who: 'Sequencing · rough',
+      blurb: 'How the three efforts roll out: the Enhancement first, then the TM and AM experiences in parallel through 2027. Click a bar or card to open that experience.',
+      view: () => html`<div class="an-stage an-stage_desktop"><${AN.Roadmap} /></div>` },
     { id: 'quick', n: 1, label: 'Enhancement: Related on Dashboard', who: 'Territory Manager · Apex iPad',
       blurb: 'Short-term fix: the HQ/regional files from the Related tab sit right on the Visit Dashboard. TMs tap a file and preview it without leaving the dashboard.',
       view: (p) => html`<div class="an-stage"><${AN.Ipad}><${AN.ShortTermDashboard} ...${p} /></${AN.Ipad}></div>` },
@@ -16,9 +19,6 @@
     { id: 'am', n: 3, label: 'AM: Guided Publishing', who: 'Account Manager · Salesforce desktop',
       blurb: 'Account Managers publish once from the HQ account: one step per category, files dropped where they belong, and a live iPad preview of what TMs will see.',
       view: (p) => html`<div class="an-stage an-stage_desktop"><${AN.AmApp} ...${p} /></div>` },
-    { id: 'roadmap', label: 'Roadmap', icon: 'date_time', who: 'Sequencing · rough',
-      blurb: 'How the three efforts roll out: the Enhancement first, then the TM and AM experiences in parallel through 2027. Click a bar or card to open that experience.',
-      view: () => html`<div class="an-stage an-stage_desktop"><${AN.Roadmap} /></div>` },
   ];
 
   const readHash = () => (EXPERIENCES.find((e) => '#' + e.id === location.hash) || EXPERIENCES[0]).id;
