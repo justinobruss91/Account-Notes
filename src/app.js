@@ -13,6 +13,9 @@
     { id: 'am', label: 'AM: Guided Publishing', who: 'Account Manager · Salesforce desktop',
       blurb: 'Account Managers publish once from the HQ account: one step per category, files dropped where they belong, and a live iPad preview of what TMs will see.',
       view: (p) => html`<div class="an-stage an-stage_desktop"><${AN.AmApp} ...${p} /></div>` },
+    { id: 'roadmap', label: 'Roadmap', who: 'Sequencing · rough',
+      blurb: 'How the three efforts roll out: the Enhancement first, then the TM and AM experiences in parallel through 2027. Click a bar or card to open that experience.',
+      view: () => html`<div class="an-stage an-stage_desktop"><${AN.Roadmap} /></div>` },
   ];
 
   const readHash = () => (EXPERIENCES.find((e) => '#' + e.id === location.hash) || EXPERIENCES[0]).id;
