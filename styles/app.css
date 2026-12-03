@@ -156,7 +156,7 @@ body { color: var(--slds-g-color-on-surface-3); }
 /* ---------- Salesforce desktop ---------- */
 .an-sf { background: var(--slds-g-color-surface-2); border-radius: var(--slds-g-radius-border-4); overflow: hidden; box-shadow: var(--slds-g-shadow-3); border: 1px solid var(--slds-g-color-border-1); }
 .an-sf__global { display: flex; align-items: center; justify-content: space-between; height: 3rem; padding: 0 var(--slds-g-spacing-4); background: var(--slds-g-color-surface-1); }
-.an-sf__logo { width: 2.75rem; height: 1.9rem; border-radius: 50%; background: var(--slds-g-color-palette-cloud-blue-60, #1b96ff); }
+.an-sf__logo { flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--slds-g-color-palette-cloud-blue-60, #1b96ff); }
 .an-sf__search { width: 36rem; } .an-sf__search-icon { display: flex; align-items: center; color: var(--slds-g-color-on-surface-1); }
 .an-sf__avatar { width: 2rem; height: 2rem; border-radius: var(--slds-g-radius-border-circle); display: inline-flex; align-items: center; justify-content: center; background: var(--slds-g-color-accent-container-1); color: var(--slds-g-color-on-accent-1); font-size: var(--slds-g-font-scale-neg-1); font-weight: 700; }
 .an-sf__context .slds-context-bar__icon-action { display: flex; align-items: center; padding: 0 var(--slds-g-spacing-3); color: var(--slds-g-color-on-surface-2); }
