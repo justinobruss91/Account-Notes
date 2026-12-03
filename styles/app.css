@@ -208,7 +208,7 @@ body { color: var(--slds-g-color-on-surface-3); }
 .an-confirm__device { min-width: 0; }
 .an-opts { display: flex; flex-direction: column; gap: var(--slds-g-spacing-2); }
 
-/* ---------- Roadmap ---------- */
+/* ---------- Sequence ---------- */
 .an-road { display: flex; flex-direction: column; gap: var(--slds-g-spacing-4); }
 .an-road__card { margin: 0; padding: var(--slds-g-spacing-5); }
 .an-road__head { display: flex; gap: var(--slds-g-spacing-5); align-items: flex-start; justify-content: space-between; margin-bottom: var(--slds-g-spacing-5); }

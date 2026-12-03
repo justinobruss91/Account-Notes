@@ -1,4 +1,4 @@
-/* Rough stairstep roadmap. Durations are placeholders to show sequencing and
+/* Rough stairstep sequence (suggested order, not a committed plan). Durations are placeholders to show sequencing and
  * relative complexity, not estimates. Edit PHASES to change the picture. */
 (function () {
   const AN = window.AN;
@@ -24,7 +24,7 @@
 
   const pct = (m) => `${(m / TOTAL) * 100}%`;
 
-  AN.Roadmap = () => {
+  AN.Sequence = () => {
     const go = (id) => { location.hash = id; };
     // rows top→bottom: higher-complexity phases on top, so the chart climbs left→right
     const rows = [...PHASES].sort((a, b) => b.step - a.step || a.n - b.n);
@@ -32,7 +32,7 @@
       <article class="slds-card an-road__card">
         <header class="an-road__head">
           <div>
-            <h2 class="slds-text-heading_medium"><b>Account Notes — rough sequencing</b></h2>
+            <h2 class="slds-text-heading_medium"><b>Account Notes — suggested sequence</b></h2>
             <p class="an-meta">Starts with a small, low-risk enhancement, then the larger TM and AM changes run in parallel. Lengths are rough suggestions to show order and relative size, not dates or estimates.</p>
           </div>
           <div class="an-road__legend">

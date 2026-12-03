@@ -91,7 +91,7 @@
             <span class="an-brief__addr">Addresses: ${e.addresses.join(' · ')}</span>
             <span class="an-link">View in prototype →</span>
           </button>`)}</div>
-        <a class="an-link" href="#roadmap">See the roadmap →</a>
+        <a class="an-link" href="#sequence">See the suggested sequence →</a>
       </${Section}>
 
       <div class="an-brief__cols">
